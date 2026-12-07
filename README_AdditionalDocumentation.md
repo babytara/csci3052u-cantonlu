@@ -240,7 +240,7 @@ the are significant enough to distinguish the models based on their performance,
 "real" means the interval doesn't include 0 for macro-F1, or the McNemar p-value is less than 0.05 for accuracy. "inconclusive" means
 that there isn't sufficient evidence to distinguish the models.
 
-## Test Confustion Matrices
+## Test Confusion Matrices
 `src/confusion_test.py` creates a confusion matrix in `results/confusion_matrix/`
 
 ##Robustness and Ablation
