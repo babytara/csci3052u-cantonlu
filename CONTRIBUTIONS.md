@@ -53,3 +53,22 @@
 | Olohigbe Uantioje | AI_USE.md and CONTRIBUTIONS.md entries | Update AI use and contribution markdown |
 | Kabishan Sutarman | Release tag and README check | ag exists and every README table matches results/*.csv |
 |Jin Sutharman | Compelted writing and records,  built main tables and figure.| 
+
+## Milestone 6
+|Members | Block | Tasks |
+| --- | --- | --- |
+| Gabriel Pedraza Perez | Data, experimental setup, methods, and models | CantoNLU tasks and key stats, one example per task, splits and preprocessing, metrics, compute and environment. Majority-class benchmark, TF-IDF logistic regression baseline, Claude Haiku 4.5 zero-shot and why it suits the task, tuning procedure and fairness controls. |
+| Omotara Suleiman | Repository and regeneration | reproduce.sh (or equivalent): one command rebuilding the main table and figure from saved predictions and cache; pinned requirements.txt; no local paths. README with 5 sections: project summary, environment setup, data setup (source, license, download command), main result regeneration (command, seeds, runtime, output paths), expected output snippet. Release tag. |
+| Olohigbe Uantioje | Error analysis, sensitivity, robustness, ablation | Confusion matrices, LD Mandarin over-prediction, sentiment ok class, representative errors, C-grid sensitivity, label-noise table, LD ablation. |
+| Kabishan Sutharman | Uncertainty and Comparison | Bootstrap 95% confidence intervals for macro-F1. Paired comparison of each model against the baselines on the same examples. State which gaps are within noise. Address limitations and risks, and an overall conclusion. |
+| Jin Sutharman | Peer feedback and Presentation production | Task Labelling, Peer Review and Response, Creation and editing of video presentation. Handling Submission. Appendix B and C. Portion of data properties and experimental setup.  |
+
+**Support Task**
+| Members | Support Task | Work Done |
+| --- | --- | --- |
+| Gabriel Pedraza Perez | Independent fresh-clone test | Ran bash reproduce.sh from a fresh clone in a new venv and confirms the printed table matches the README |
+| Omotara Suleiman | Release tag and README check | Tag points at the final commit; README TODOs are filled; README tables match results/*.csv |
+| Olohigbe Uantioje | Assembly into the template | One PDF in the course template with all sections, appendices, repo link and video link; main body is 6 to 8 pages (references and appendices excluded) |
+| Kabishan Sutarman | Consistency pass | Numbers, run IDs and wording match across report, slides, README and log |
+|Jin Sutharman | Submission upload | Edit and Combine presentation video, submit PDF report, slides, and repo link submitted on Canvas | 
+
