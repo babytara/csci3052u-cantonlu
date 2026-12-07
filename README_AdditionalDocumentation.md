@@ -148,7 +148,7 @@ From the repository root:
 ```bash
 python -m src.compare
 ```
-The saved predictions from every model are read and turned into a table with confidence intervals. It splits rows by model and uses `assert` to confirm that all models have identical gold labels in the same order. To keep the comparisons fair, all the models used the same resamples: `idxs = rng.intergers(0, n, (N_BOOT,n))`. The results are in `results/comparison.csv`.
+The saved predictions from every model are read and turned into a table with confidence intervals. It splits rows by model and uses `assert` to confirm that all models have identical gold labels in the same order. To keep the comparisons fair, all the models used the same resamples: `idxs = rng.integers(0, n, (N_BOOT,n))`. The results are in `results/comparison.csv`.
 The table below shows the comparison data using a 95% CI range of [accuracy-0.08, +0.08]. This allows us to understand how much overlap there is between each model and task. 
 
 | task      | model             | n   | accuracy             | macro_f1             |
@@ -241,7 +241,7 @@ the are significant enough to distinguish the models based on their performance,
 that there isn't sufficient evidence to distinguish the models.
 
 ## Test Confustion Matrices
-`src/confustion_test.py` creates a confusion matrix in `results/confusion_matrix/`
+`src/confusion_test.py` creates a confusion matrix in `results/confusion_matrix/`
 
 ##Robustness and Ablation
 **Ablation:**
